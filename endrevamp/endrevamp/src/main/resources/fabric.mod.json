@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "endrevamp",
+	"version": "${version}",
+	"name": "End Revamp",
+	"description": "Adds warped water pools, glowing End Jellies, the Electrocuted effect and the Ender Dinner to the End.",
+	"authors": ["You"],
+	"contact": {},
+	"license": "CC0-1.0",
+	"icon": "assets/endrevamp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.endrevamp.EndRevampMod"],
+		"client": ["com.endrevamp.client.EndRevampClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
